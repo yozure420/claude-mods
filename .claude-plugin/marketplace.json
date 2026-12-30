@@ -1,0 +1,16 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "yozure420" },
+  "plugins": [
+    {
+      "name": "cat-spinner",
+      "source": "./cat-spinner",
+      "description": "作業中の表示を、走る茶トラ猫「とらさん」に変える"
+    },
+    {
+      "name": "token-meter",
+      "source": "./token-meter",
+      "description": "トークン使用量と、会話・プランの残りを横のパネルに出す"
+    }
+  ]
+}

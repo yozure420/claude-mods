@@ -1,0 +1,15 @@
+{
+  "name": "token-meter",
+  "version": "0.2.0",
+  "description": "作業ごとのトークン使用量と、会話・プランの残りを横のパネルに表示する",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "userConfig": {
+    "utc_offset_hours": {
+      "type": "number",
+      "title": "時差（UTCとの差、時間）",
+      "description": "時刻の表示に使う時差。日本は 9、イギリス（冬時間）は 0、ニューヨーク（冬時間）は -5",
+      "default": 9
+    }
+  }
+}

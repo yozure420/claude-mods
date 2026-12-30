@@ -1,0 +1,7 @@
+{
+  "name": "cat-spinner",
+  "version": "0.4.2",
+  "description": "作業中のスピナーを走る茶トラ猫（とらさん）に置き換え、話しかけると返事をする。ふだんは入力欄の上に常駐する",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
